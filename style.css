@@ -1,0 +1,395 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+
+header {
+    background: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e5e5e5;
+}
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: #1E5BBE;
+}
+nav a {
+    color: #1E5BBE;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 25px;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+.hero {
+    background: #1E5BBE; 
+    padding: 120px 40px;
+    text-align: center;
+    position: relative;
+    color: white;
+
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+.hero h2 {
+    font-size: 45px;
+    margin: 0;
+    font-weight: bold;
+}
+.hero p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+.hero button {
+    background: #1E5BBE;
+    color: white;
+    padding: 12px 28px;
+    border: none;
+    font-size: 18px;
+    border-radius: 6px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.hero button:hover {
+    background: #164a96;
+}
+
+
+.simple-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 40px;
+    align-items: center;
+    gap: 30px;
+    background: white;
+}
+.simple-card {
+    width: 50%;
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.10);
+}
+.simple-date {
+    font-size: 48px;
+    font-weight: bold;
+}
+.simple-item {
+    display: flex;
+    align-items: center;
+    margin-top: 22px;
+}
+.simple-icon {
+    width: 42px;
+    height: 42px;
+    background: #dff0ff;
+    border-radius: 50%;
+    margin-right: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+.simple-title {
+    font-size: 17px;
+    font-weight: 600;
+}
+.simple-amount {
+    margin-left: auto;
+    font-weight: 600;
+}
+.simple-text {
+    width: 50%;
+}
+.simple-text h2 {
+    font-size: 32px;
+    color: #1E5BBE;
+}
+.simple-text p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.pixel-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 40px;
+    align-items: center;
+    gap: 30px;
+    background: white;
+}
+.pixel-card {
+    width: 50%;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 12px 50px rgba(0,0,0,0.12);
+}
+.pixel-tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+}
+.pixel-tabs div {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+    color: #777;
+}
+.pixel-tabs .active {
+    color: #000;
+    font-weight: 700;
+}
+.pixel-body {
+    padding: 25px;
+}
+.pixel-date-block {
+    display: flex;
+    align-items: center;
+}
+.pixel-date {
+    font-size: 32px;
+    font-weight: 700;
+}
+.pixel-right {
+    margin-left: auto;
+    font-size: 18px;
+    font-weight: 700;
+}
+.pixel-item {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.pixel-icon {
+    width: 42px;
+    height: 42px;
+    background: #dff0ff;
+    border-radius: 50%;
+    margin-right: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.pixel-title {
+    font-size: 17px;
+    font-weight: 600;
+}
+.pixel-amount {
+    margin-left: auto;
+    font-weight: 600;
+    font-size: 17px;
+}
+.pixel-text {
+    width: 50%;
+}
+.pixel-text h2 {
+    font-size: 32px;
+    color: #1E5BBE;
+}
+.pixel-text p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.features {
+    padding: 60px 40px;
+    text-align: center;
+    background: white;
+}
+.features h2 {
+    color: #1E5BBE;
+    font-size: 30px;
+}
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.card {
+    width: 280px;
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    text-align: center;
+}
+.card img {
+    width: 70px;
+    height: 70px;
+}
+.card h3 {
+    color: #1E5BBE;
+    margin-top: 15px;
+}
+.card p {
+    color: #555;
+}
+.features-new {
+    padding: 70px 40px;
+    text-align: center;
+    background: white;
+}
+.features-new h2 {
+    font-size: 38px;
+    color: #222;
+    margin-bottom: 50px;
+}
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 55px;
+}
+.feature-box {
+    text-align: center;
+    padding: 10px;
+}
+.feature-icon {
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    border-radius: 18px;
+    background: #ddf7dd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: #00aa42;
+    font-weight: bold;
+}
+.feature-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 18px;
+}
+.feature-desc {
+    font-size: 16px;
+    color: #555;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+
+.chart-section {
+    padding: 60px 40px;
+    text-align: center;
+    background: white;
+}
+.chart-section h2 {
+    color: #1E5BBE;
+    font-size: 30px;
+}
+.pie-chart {
+    width: 400px;
+    margin-top: 20px;
+}
+
+.review-section {
+    padding: 60px 40px;
+    text-align: center;
+    background: white;
+}
+.review-section h2 {
+    font-size: 36px;
+    color: #1E5BBE;
+    font-family: 'Playfair Display', serif;
+}
+.stars {
+    font-size: 22px;
+    margin: 10px 0 30px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.star {
+    color: gold;
+}
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.review-card {
+    width: 280px;
+    background: #f6faff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+.review-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+}
+.review-name {
+    margin-top: 12px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #1E5BBE;
+}
+
+/* ========== FLOATING SUPPORT BUTTON ========== */
+.support-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #1E5BBE;
+    color: white;
+    padding: 12px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    cursor: pointer;
+    text-decoration: none;
+}
+.support-btn:hover {
+    background: #164a96;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background: #1E5BBE;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+footer a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: 500;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+
